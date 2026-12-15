@@ -8,7 +8,6 @@
 </p>
 
 <h3 align="center">AI Engineer | Software Engineer</h3>
-<p align="center">Selvam · MCA student · Class of 2027</p>
 
 <p align="center">
   <a href="./assets/terminal-static.svg" title="View static terminal">
@@ -25,5 +24,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/selvamsr/">Connect on LinkedIn</a>
+  <a href="https://www.linkedin.com/in/selvamsr/">LinkedIn</a> &middot;
+  <a href="mailto:selvamrajadev@gmail.com">selvamrajadev@gmail.com</a>
 </p>

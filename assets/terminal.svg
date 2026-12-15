@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 413" width="640" height="413" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="21" fill="#E6EDF3">
 <title id="title">Selvam’s Linux terminal</title>
-<desc id="desc">MCA student graduating in 2027 in Tamil Nadu, India. Python, Java, SQL, Linux, Git and GitHub. Interested in AI agents, tool calling, RAG, MCP, automation, machine learning and system design.</desc>
+<desc id="desc">Selvam, AI and software engineer in Tamil Nadu, India. Builds REST APIs and browser extensions. Python, Java, SQL, Linux, Git and GitHub. Interested in AI agents, tool calling, RAG, MCP, automation, machine learning and system design.</desc>
 <style>
 @keyframes window {0%,100%{opacity:0} 1%,98%{opacity:1}}
 .window {animation:window 18s linear infinite}
@@ -119,8 +119,8 @@
 <text x="166" y="162" fill="#BC8CFF" textLength="63.25" lengthAdjust="spacingAndGlyphs">Focus</text>
 <text x="245" y="162" fill="#E6EDF3" textLength="316.25" lengthAdjust="spacingAndGlyphs">AI &amp; software engineering</text>
 <text x="25" y="187" fill="#BC8CFF" xml:space="preserve" textLength="101.20" lengthAdjust="spacingAndGlyphs"> ( o.o )</text>
-<text x="166" y="187" fill="#BC8CFF" textLength="63.25" lengthAdjust="spacingAndGlyphs">Study</text>
-<text x="245" y="187" fill="#E6EDF3" textLength="227.70" lengthAdjust="spacingAndGlyphs">MCA student · 2027</text>
+<text x="166" y="187" fill="#BC8CFF" textLength="63.25" lengthAdjust="spacingAndGlyphs">Build</text>
+<text x="245" y="187" fill="#E6EDF3" textLength="366.85" lengthAdjust="spacingAndGlyphs">REST APIs, browser extensions</text>
 <text x="25" y="212" fill="#79C0FF" xml:space="preserve" textLength="101.20" lengthAdjust="spacingAndGlyphs">  &gt; ^ &lt; </text>
 <text x="166" y="212" fill="#BC8CFF" textLength="50.60" lengthAdjust="spacingAndGlyphs">Code</text>
 <text x="245" y="212" fill="#E6EDF3" textLength="215.05" lengthAdjust="spacingAndGlyphs">Python, Java, SQL</text>

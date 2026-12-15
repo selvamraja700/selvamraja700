@@ -75,7 +75,7 @@ def render(animated):
     art = [r"  /\_/\ ", r" ( o.o )", r"  > ^ < ", " /|_$_|\\", r"(_/   \_)"]
     for index, (key, val) in enumerate([
         ("Focus", "AI & software engineering"),
-        ("Study", "MCA student · 2027"),
+        ("Build", "REST APIs, browser extensions"),
         ("Code", "Python, Java, SQL"),
         ("Tools", "Linux, Git, GitHub"),
         ("Home", "Tamil Nadu, India"),
@@ -104,7 +104,7 @@ def render(animated):
     output = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 413" width="640" height="413" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="21" fill="#E6EDF3">',
         '<title id="title">Selvam’s Linux terminal</title>',
-        '<desc id="desc">MCA student graduating in 2027 in Tamil Nadu, India. Python, Java, SQL, Linux, Git and GitHub. Interested in AI agents, tool calling, RAG, MCP, automation, machine learning and system design.</desc>',
+        '<desc id="desc">Selvam, AI and software engineer in Tamil Nadu, India. Builds REST APIs and browser extensions. Python, Java, SQL, Linux, Git and GitHub. Interested in AI agents, tool calling, RAG, MCP, automation, machine learning and system design.</desc>',
     ]
     if css:
         output += ['<style>', *css, '</style>']
