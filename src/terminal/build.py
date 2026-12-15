@@ -14,6 +14,43 @@ def pct(seconds):
     return f"{seconds * 100 / DURATION:.3f}%"
 
 
+def penguin():
+    # Half-sprite mirrored around the beak. Each cell is five SVG units.
+    rows = [
+        ".........ccc",
+        ".......ccbbb",
+        "......cbbbbb",
+        "......cbbbbb",
+        ".....cbbwwwb",
+        ".....cbwwwww",
+        ".....cbwwbbw",
+        ".....cbwwbby",
+        ".....cbbwyya",
+        ".....cbbbaya",
+        "....cbbbwwaa",
+        "....cbbwwwww",
+        "...cbbwwwwww",
+        "..cbbbwwwwww",
+        "..cbbwswwwww",
+        ".cbbbswwwwww",
+        ".cbbbswwwwww",
+        ".cbbbswwwwww",
+        "..cbyysswwww",
+        "...yyyyyswww",
+        "..ayyyyyysss",
+        ".ayyyyyyyabb",
+        "..aaaaaaabbb",
+    ]
+    colors = dict(c="#79C0FF", b="#243456", w="#F0F6FC", s="#B9D8F3",
+                  y="#FFCC59", a="#ED8B39")
+    parts = ['<g transform="translate(21 149) scale(5)" shape-rendering="crispEdges">']
+    for code, color in colors.items():
+        path = "".join(f"M{x} {y}h1v1h-1z" for y, row in enumerate(rows)
+                       for x, cell in enumerate(row + row[::-1]) if cell == code)
+        parts.append(f'<path fill="{color}" d="{path}"/>')
+    return "".join(parts) + "</g>"
+
+
 def render(animated):
     css = []
     body = []
@@ -71,8 +108,8 @@ def render(animated):
     label(22, 96, "Selvam", CYAN, reveal("identity", 1.24))
     command(131, "fastfetch", 1.55)
     body.append(f'<g{reveal("fetch",2.84)}>')
-    # A small shell cat beside the fastfetch output.
-    art = [r"  /\_/\ ", r" ( o.o )", r"  > ^ < ", " /|_$_|\\", r"(_/   \_)"]
+    # Pixel penguin, aligned to the five fastfetch rows.
+    body.append(penguin())
     for index, (key, val) in enumerate([
         ("Focus", "AI & software engineering"),
         ("Build", "REST APIs, browser extensions"),
@@ -81,7 +118,6 @@ def render(animated):
         ("Home", "Tamil Nadu, India"),
     ]):
         y = 162 + index * 25
-        label(25, y, art[index], [VIOLET, VIOLET, CYAN, CYAN, MINT][index], ' xml:space="preserve"')
         label(166, y, key, VIOLET)
         label(245, y, val)
     body.append('</g>')
@@ -104,7 +140,7 @@ def render(animated):
     output = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 413" width="640" height="413" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="21" fill="#E6EDF3">',
         '<title id="title">Selvam’s Linux terminal</title>',
-        '<desc id="desc">Selvam, AI and software engineer in Tamil Nadu, India. Builds REST APIs and browser extensions. Python, Java, SQL, Linux, Git and GitHub. Interested in AI agents, tool calling, RAG, MCP, automation, machine learning and system design.</desc>',
+        '<desc id="desc">Linux penguin beside the fastfetch output. Selvam, AI and software engineer in Tamil Nadu, India. Builds REST APIs and browser extensions. Python, Java, SQL, Linux, Git and GitHub. Interested in AI agents, tool calling, RAG, MCP, automation, machine learning and system design.</desc>',
     ]
     if css:
         output += ['<style>', *css, '</style>']
