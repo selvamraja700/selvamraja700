@@ -20,14 +20,8 @@
 </p>
 
 <p align="center">
-  <img src="./assets/icons/python.svg" width="69" alt="Python">
-  <img src="./assets/icons/java.svg" width="69" alt="Java">
-  <img src="./assets/icons/javascript.svg" width="69" alt="JavaScript">
-  <img src="./assets/icons/spring.svg" width="69" alt="Spring Boot (foundational)">
-  <img src="./assets/icons/mongodb.svg" width="69" alt="MongoDB">
-  <img src="./assets/icons/linux.svg" width="69" alt="Linux">
-  <img src="./assets/icons/git.svg" width="69" alt="Git">
-  <img src="./assets/icons/github.svg" width="69" alt="GitHub">
+  <img src="./assets/icons/development.svg" width="290" alt="Python, Java, JavaScript, Spring Boot (foundational)">
+  <img src="./assets/icons/tools.svg" width="290" alt="MongoDB, Linux, Git, GitHub">
 </p>
 
 <p align="center">

@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="84" height="76" viewBox="0 0 84 76">
-  <title>Linux</title>
-  <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
-  <g transform="translate(22 9)" color="#E6EDF3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M8 27C8 22 13 19 13 11C13 0 27 0 27 11C27 20 33 22 32 27M15 34Q20 36 25 34"/><ellipse cx="20" cy="25" rx="7" ry="8" fill="currentColor"/><path d="M17 11V12M23 11V12"/><path stroke="#F2D875" d="M16 15L20 13L24 15L20 17ZM3 32L8 27L14 36L4 35ZM37 32L32 27L26 36L36 35Z"/></g>
-  <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Linux</text>
-</svg>

@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="84" height="76" viewBox="0 0 84 76">
-  <title>JavaScript</title>
-  <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
-  <g transform="translate(22 9)" color="#F2D875" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4" width="32" height="32" rx="4" fill="currentColor"/><path stroke="#10151D" stroke-width="3" d="M18 17V27C18 32 12 32 11 28M31 19C28 14 20 18 25 22L30 25C35 30 26 33 23 28"/></g>
-  <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">JavaScript</text>
-</svg>

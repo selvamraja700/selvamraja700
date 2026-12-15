@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 76" width="352" height="76">
+  <title>MongoDB, Linux, Git, GitHub</title>
+  <g transform="translate(2 0)">
+    <title>MongoDB</title>
+    <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+    <g transform="translate(22 9)" color="#63DBB5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M20 2C18 8 0 22 20 35C39 21 22 9 20 2Z" fill="currentColor"/><path stroke="#10151D" stroke-width="1.5" d="M20 16V35"/><path d="M20 34V38"/></g>
+    <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">MongoDB</text>
+  </g>
+  <g transform="translate(90 0)">
+    <title>Linux</title>
+    <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+    <g transform="translate(22 9)" color="#E6EDF3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M8 27C8 22 13 19 13 11C13 0 27 0 27 11C27 20 33 22 32 27M15 34Q20 36 25 34"/><ellipse cx="20" cy="25" rx="7" ry="8" fill="currentColor"/><path d="M17 11V12M23 11V12"/><path stroke="#F2D875" d="M16 15L20 13L24 15L20 17ZM3 32L8 27L14 36L4 35ZM37 32L32 27L26 36L36 35Z"/></g>
+    <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Linux</text>
+  </g>
+  <g transform="translate(178 0)">
+    <title>Git</title>
+    <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+    <g transform="translate(22 9)" color="#FF967C" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="7" y="7" width="26" height="26" rx="3" transform="rotate(45 20 20)" fill="currentColor"/><g stroke="#10151D" stroke-width="3"><path d="M13 6L28 21M19 12V28"/><circle cx="19" cy="12" r="1.7"/><circle cx="19" cy="28" r="1.7"/><circle cx="28" cy="21" r="1.7"/></g></g>
+    <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Git</text>
+  </g>
+  <g transform="translate(266 0)">
+    <title>GitHub</title>
+    <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+    <g transform="translate(22 9)" color="#C6ADFF" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="20" cy="20" r="17" fill="currentColor"/><path stroke="#10151D" fill="#10151D" d="M16 37V31Q12 32 10 28L8 26Q11 26 12 28Q14 30 16 29L17 27Q7 26 10 16L12 14L12 9L17 11H23L28 9V14Q36 25 23 27Q25 29 24 37Z"/></g>
+    <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">GitHub</text>
+  </g>
+</svg>

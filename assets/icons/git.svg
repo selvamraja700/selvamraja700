@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="84" height="76" viewBox="0 0 84 76">
-  <title>Git</title>
-  <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
-  <g transform="translate(22 9)" color="#FF967C" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="7" y="7" width="26" height="26" rx="3" transform="rotate(45 20 20)" fill="currentColor"/><g stroke="#10151D" stroke-width="3"><path d="M13 6L28 21M19 12V28"/><circle cx="19" cy="12" r="1.7"/><circle cx="19" cy="28" r="1.7"/><circle cx="28" cy="21" r="1.7"/></g></g>
-  <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Git</text>
-</svg>

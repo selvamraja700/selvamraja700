@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 76" width="352" height="76">
+  <title>Python, Java, JavaScript, Spring Boot (foundational)</title>
+  <g transform="translate(2 0)">
+    <title>Python</title>
+    <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+    <g transform="translate(22 9)" color="#79C0FF" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" d="M12 10V6Q12 2 20 2T28 6V15Q28 20 23 20H15Q9 20 9 26V29H6Q1 29 1 20T6 11H20V10Z"/><circle cx="16" cy="6" r="1.5" fill="#10151D"/><g transform="rotate(180 20 20)" color="#F2D875" stroke="#F2D875"><path fill="currentColor" d="M12 10V6Q12 2 20 2T28 6V15Q28 20 23 20H15Q9 20 9 26V29H6Q1 29 1 20T6 11H20V10Z"/><circle cx="16" cy="6" r="1.5" fill="#10151D"/></g></g>
+    <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Python</text>
+  </g>
+  <g transform="translate(90 0)">
+    <title>Java</title>
+    <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+    <g transform="translate(22 9)" color="#FFAA83" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M18 18C8 12 27 10 23 2M23 19Q17 15 29 10M6 22Q18 26 30 22L28 29Q19 34 10 29ZM31 22C39 18 38 27 31 28M4 33Q17 38 34 33M13 38H27"/></g>
+    <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Java</text>
+  </g>
+  <g transform="translate(178 0)">
+    <title>JavaScript</title>
+    <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+    <g transform="translate(22 9)" color="#F2D875" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4" width="32" height="32" rx="4" fill="currentColor"/><path stroke="#10151D" stroke-width="3" d="M18 17V27C18 32 12 32 11 28M31 19C28 14 20 18 25 22L30 25C35 30 26 33 23 28"/></g>
+    <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">JavaScript</text>
+  </g>
+  <g transform="translate(266 0)">
+    <title>Spring Boot</title>
+    <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+    <g transform="translate(22 9)" color="#7EE787" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M7 30C-1 15 12 9 21 9Q30 9 34 3C38 29 27 40 10 31Q25 29 30 16Q21 27 7 30Z" fill="currentColor"/><circle cx="5" cy="35" r="1.8" fill="currentColor"/></g>
+    <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Spring Boot</text>
+  </g>
+</svg>

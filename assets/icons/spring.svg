@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="84" height="76" viewBox="0 0 84 76">
-  <title>Spring Boot</title>
-  <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
-  <g transform="translate(22 9)" color="#7EE787" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M7 30C-1 15 12 9 21 9Q30 9 34 3C38 29 27 40 10 31Q25 29 30 16Q21 27 7 30Z" fill="currentColor"/><circle cx="5" cy="35" r="1.8" fill="currentColor"/></g>
-  <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Spring Boot</text>
-</svg>
