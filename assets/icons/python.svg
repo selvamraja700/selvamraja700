@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="76" viewBox="0 0 84 76">
+  <title>Python</title>
+  <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+  <g transform="translate(22 9)" color="#79C0FF" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" d="M12 10V6Q12 2 20 2T28 6V15Q28 20 23 20H15Q9 20 9 26V29H6Q1 29 1 20T6 11H20V10Z"/><circle cx="16" cy="6" r="1.5" fill="#10151D"/><g transform="rotate(180 20 20)" color="#F2D875" stroke="#F2D875"><path fill="currentColor" d="M12 10V6Q12 2 20 2T28 6V15Q28 20 23 20H15Q9 20 9 26V29H6Q1 29 1 20T6 11H20V10Z"/><circle cx="16" cy="6" r="1.5" fill="#10151D"/></g></g>
+  <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Python</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="76" viewBox="0 0 84 76">
+  <title>MongoDB</title>
+  <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+  <g transform="translate(22 9)" color="#63DBB5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M20 2C18 8 0 22 20 35C39 21 22 9 20 2Z" fill="currentColor"/><path stroke="#10151D" stroke-width="1.5" d="M20 16V35"/><path d="M20 34V38"/></g>
+  <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">MongoDB</text>
+</svg>

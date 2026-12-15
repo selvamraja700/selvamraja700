@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="76" viewBox="0 0 84 76">
+  <title>Java</title>
+  <rect x=".5" y=".5" width="83" height="75" rx="10" fill="#10151D" stroke="#30363D"/>
+  <g transform="translate(22 9)" color="#FFAA83" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M18 18C8 12 27 10 23 2M23 19Q17 15 29 10M6 22Q18 26 30 22L28 29Q19 34 10 29ZM31 22C39 18 38 27 31 28M4 33Q17 38 34 33M13 38H27"/></g>
+  <text x="42" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#E6EDF3">Java</text>
+</svg>
