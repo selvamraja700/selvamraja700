@@ -1,72 +1,29 @@
- <div align="center">
-
-<img src="https://ik.imagekit.io/Selvamraj700/MineCraftImage.png" width="150" alt="Selvam Minecraft Avatar" />
-
-# SELVAM
-
-### Backend Engineer
-
-Building reliable backend systems and solving real-world engineering problems.
-
-[GitHub](https://github.com/selvamraja700) · [Repositories](https://github.com/selvamraja700?tab=repositories)
-
-📍 Tirunelveli, Tamil Nadu, India
-
-</div>
-
----
-
-## About Me
-
-I'm a developer focused on backend engineering, problem-solving, and building practical software applications.
-
-- Focused on Java backend development.
-- Learning and building applications using Spring and Spring Boot.
-- Working with Python for backend development.
-- Interested in database design and system architecture.
-- Practicing Data Structures and Algorithms.
-
-## Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Programming Languages | Java, Python, SQL |
-| Backend Frameworks | Spring, Spring Boot, Flask, FastAPI |
-| Databases | MySQL, MongoDB |
-| Operating Systems | Linux |
-| Tools | Git, GitHub |
-| Core Concepts | OOP, DSA, DBMS, REST APIs |
-
-## Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,spring,mysql,mongodb,linux,git,github" alt="Backend Technology Stack" />
+  <a href="./assets/workspace-static.png" title="View static workspace">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/workspace-static.png">
+      <img src="./assets/workspace.gif" width="100%" alt="Midnight Linux workspace. Selvam writes code beside a neural network display as rain falls over the city.">
+    </picture>
+  </a>
 </p>
 
-## Selected Projects
-
-- [zgeowebapplatest](https://github.com/selvamraja700/zgeowebapplatest)
-- [JOB_AI](https://github.com/selvamraja700/JOB_AI)
-- [ShopSphere](https://github.com/selvamraja700/ShopSphere)
-- [Mca_ProjectFinal](https://github.com/selvamraja700/Mca_ProjectFinal)
-
-## GitHub Statistics
+<h3 align="center">AI Engineer | Software Engineer</h3>
+<p align="center">Selvam · MCA student · Class of 2027</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=selvamraja700&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=selvamraja700&theme=github-dark-blue&hide_border=true" height="165" />
+  <a href="./assets/terminal-static.svg" title="View static terminal">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal-static.svg">
+      <img src="./assets/terminal.svg" width="100%" alt="Selvam's Linux terminal. Languages include Python, Java and SQL. Interests include AI agents, tool calling, RAG, MCP, machine learning and system design.">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=selvamraja700&theme=github-compact&hide_border=true" width="100%" />
+  <img src="./assets/icons/development.svg" width="290" alt="Python, Java, JavaScript, Spring Boot (foundational)">
+  <img src="./assets/icons/tools.svg" width="290" alt="MongoDB, Linux, Git, GitHub">
 </p>
 
----
-
-<div align="center">
-
-**Consistency beats talent.**
-
-*Learning. Building. Improving.*
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/selvamsr/">Connect on LinkedIn</a>
+</p>
